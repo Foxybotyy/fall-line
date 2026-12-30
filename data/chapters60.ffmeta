@@ -1,0 +1,54 @@
+;FFMETADATA1
+title=Fall Line
+comment=Rescue 07 and 09  /  A 60-second canyon rescue. Cloud climb. Mix B with Celeste on the return channel.
+genre=Action
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=108
+title=In pursuit
+[CHAPTER]
+TIMEBASE=1/24
+START=108
+END=366
+title=Ejection
+[CHAPTER]
+TIMEBASE=1/24
+START=366
+END=555
+title=Interception
+[CHAPTER]
+TIMEBASE=1/24
+START=555
+END=831
+title=Pullout
+[CHAPTER]
+TIMEBASE=1/24
+START=831
+END=957
+title=Collapse
+[CHAPTER]
+TIMEBASE=1/24
+START=957
+END=1080
+title=All clear
+[CHAPTER]
+TIMEBASE=1/24
+START=1080
+END=1140
+title=Into cloud
+[CHAPTER]
+TIMEBASE=1/24
+START=1140
+END=1224
+title=Lost horizon
+[CHAPTER]
+TIMEBASE=1/24
+START=1224
+END=1344
+title=Still with me?
+[CHAPTER]
+TIMEBASE=1/24
+START=1344
+END=1440
+title=Daylight
